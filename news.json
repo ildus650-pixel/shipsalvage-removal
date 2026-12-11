@@ -1,105 +1,137 @@
 {
- "updated": "2026-12-10T19:59:30+00:00",
+ "updated": "2026-12-11T21:12:27+00:00",
  "items": {
   "en": [
    {
-    "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
-    "link": "https://gcaptain.com/uk-investigators-call-for-workboat-alarm-rule-after-sleeping-watchkeeper-grounding/",
+    "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+    "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
     "source": "gCaptain",
-    "date": "2026-12-10T16:05:09+00:00",
-    "summary": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
-    "image": "https://gcaptain.com/wp-content/uploads/2026/12/Resolute-Web_crMatthewLewis.jpg"
+    "date": "2026-12-11T19:21:07+00:00",
+    "summary": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+    "image": "https://gcaptain.com/wp-content/uploads/2026/05/2026-04-28T150824Z_556342289_RC2BMKAGRYTA_RTRMADP_3_UKRAINE-CRISIS-BRITAIN-TANKERS-800x533.jpg"
    },
    {
-    "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-    "link": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
+    "title": "Paywatch Launches Global EWA Service, Giving 5,000 StarDream Cruises Crew Instant Access to Earned Wages Internationally",
+    "link": "https://www.hellenicshippingnews.com/paywatch-launches-global-ewa-service-giving-5000-stardream-cruises-crew-instant-access-to-earned-wages-internationally/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:59+00:00",
+    "summary": "Paywatch, a workplace financial health company and Southeast Asia’s largest earned wage access (EWA) provider, has launched Paywatch Anywhere. The service lets seafarers and other maritime professionals access the wages they have earned while still at sea, anywhere in the world. Through the app, the global maritime professionals are able to access their salary in ...",
+    "image": null
+   },
+   {
+    "title": "Wärtsilä wins decarbonisation award",
+    "link": "https://www.hellenicshippingnews.com/wartsila-wins-decarbonisation-award/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:57+00:00",
+    "summary": "Maritime CleanTech has named Wärtsilä its 2026 Partner of the Year. The jury highlights how the company works with partners to cut emissions at sea, by electrifying ferries, making ship propulsion more efficient and developing alternative fuel systems for cargo and offshore vessels. Wärtsilä has helped take technology developed with industry partners and researchers, to ...",
+    "image": null
+   },
+   {
+    "title": "MIAL welcomes recommitment to the Strategic Fleet in MYEFO",
+    "link": "https://www.hellenicshippingnews.com/mial-welcomes-recommitment-to-the-strategic-fleet-in-myefo/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:55+00:00",
+    "summary": "The Mid-Year Economic and Fiscal Outlook (MYEFO) commits more than $53 million in ongoing funding for the Strategic Fleet initiatives, helping to secure the health and resilience of the Australian maritime sector. Angela Gillham, CEO of MIAL, said the recommitment to the Strategic Fleet is welcome, but must be backed by the right policy settings. ...",
+    "image": null
+   },
+   {
+    "title": "Iran Bars Ships Calling at Israeli Occupied Ports from Hormuz Passage",
+    "link": "https://www.hellenicshippingnews.com/iran-bars-ships-calling-at-israeli-occupied-ports-from-hormuz-passage/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:53+00:00",
+    "summary": "Iran’s Persian Gulf Strait Authority (PGSA) announced that vessels calling at ports in the occupied Palestinian territories from January 1, 2027, onward will be barred from transiting the Strait of Hormuz for 24 months. In a message posted on its X account, the authority reiterated its blanket ban on vessels linked to the Zionist regime. ...",
+    "image": null
+   },
+   {
+    "title": "Kalmar and ICTSI join forces to accelerate operational ramp-up at Durban Gateway Terminal with 26 refurbished Kalmar straddle carriers",
+    "link": "https://www.hellenicshippingnews.com/kalmar-and-ictsi-join-forces-to-accelerate-operational-ramp-up-at-durban-gateway-terminal-with-26-refurbished-kalmar-straddle-carriers/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:51+00:00",
+    "summary": "Kalmar has concluded a large order with International Container Terminal Services, Inc. (ICTSI) to supply and relocate 26 refurbished Kalmar straddle carriers to support the rapid operational ramp-up of Durban Gateway Terminal (DGT) at the Port of Durban, South Africa. The order was booked in Kalmar’s Q4 2026 order intake with the first batch scheduled ...",
+    "image": null
+   },
+   {
+    "title": "BPCL restarts Qatar LNG imports amid disruption",
+    "link": "https://www.hellenicshippingnews.com/bpcl-restarts-qatar-lng-imports-amid-disruption/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:49+00:00",
+    "summary": "Bharat Petroleum Corporation Ltd (BPCL) has started receiving liquefied natural gas (LNG) cargoes from Qatar under its long-term supply contract, with supplies resuming intermittently over the past few months after a disruption in March, a senior company official said on Thursday. Rahul Tandon, head of business for gas at BPCL, said three LNG cargoes from ...",
+    "image": null
+   },
+   {
+    "title": "European gas slides toward 4th weekly loss; low storage levels cap declines",
+    "link": "https://www.hellenicshippingnews.com/european-gas-slides-toward-4th-weekly-loss-low-storage-levels-cap-declines/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:47+00:00",
+    "summary": "European wholesale prices slipped on Friday, putting both continental and British benchmarks on track for their longest weekly losing streak since April, as political earthquakes in Washington and Jerusalem drained geopolitical risk premium out of global energy markets. The benchmark fell 0.9% to 77.43 euros per megawatt-hour in morning dealing, while Britain’s equivalent National Balancing ...",
+    "image": null
+   },
+   {
+    "title": "Employment rate stable in Q3 2026",
+    "link": "https://www.hellenicshippingnews.com/employment-rate-stable-in-q3-2026/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:45+00:00",
+    "summary": "In the third quarter of 2026, the employment rate of people aged 20-64 in the EU stood at 76.4%, stable compared with the previous quarter. Labour market slack – which measures the share of persons with an unmet need for employment, including those who are unemployed – stood at 11.2% of the extended labour force ...",
+    "image": null
+   },
+   {
+    "title": "Lion Shipbrokers Weekly Market Report, Week 50 2026",
+    "link": "https://www.hellenicshippingnews.com/lion-shipbrokers-weekly-market-report-week-50-2026/",
+    "source": "Hellenic Shipping",
+    "date": "2026-12-11T18:00:13+00:00",
+    "summary": "Sale & Purchase: With the holiday season approaching, activity eased to twenty-eight vessels this week (15 bulkers, 8 tankers, 3 containerships and 2 PCCs), Source: Lion Shipbrokers Limited",
+    "image": null
+   },
+   {
+    "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+    "link": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
     "source": "gCaptain",
-    "date": "2026-12-10T19:29:04+00:00",
-    "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
-    "image": "https://gcaptain.com/wp-content/uploads/2026/06/MT-Divina-800x533.jpeg"
+    "date": "2026-12-11T17:11:38+00:00",
+    "summary": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+    "image": "https://gcaptain.com/wp-content/uploads/2026/01/Polymetallic-nodules-on-seafloor.jpg"
    },
    {
-    "title": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
-    "link": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/",
+    "title": "World Oil Market to See Smaller Surplus in 2027",
+    "link": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
     "source": "gCaptain",
-    "date": "2026-12-10T19:23:45+00:00",
-    "summary": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
-    "image": "https://gcaptain.com/wp-content/uploads/2022/10/port-of-long-beach-800x626.jpeg"
-   },
-   {
-    "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
-    "link": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
-    "source": "The Loadstar",
-    "date": "2026-12-10T19:16:35+00:00",
-    "summary": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, bonds and crypto currencies. Cyber incidents are rising in the US and around the world. Finding encryption vulnerabilities in IT security systems is something highly tractable for LLMs. This will prove to be a souped-up ... The post Bloomberg: It’s never mattered more that gold can’t be hacked appeared first on The Loadstar .",
-    "image": "https://theloadstar.com/wp-content/uploads/16d5bf047b889d56bba3ff3e07700628-680x0-c-default.jpg"
-   },
-   {
-    "title": "TMC compreTMC compressors to VLAC duo ssors to VLAC duo",
-    "link": "https://www.hellenicshippingnews.com/tmc-compretmc-compressors-to-vlac-duo-ssors-to-vlac-duo/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:59+00:00",
-    "summary": "HD Hyundai Heavy Industries has awarded TMC Compressors (TMC) a deal to deliver the marine compressed air system to two very large ammonia carriers (VLACs) that are being built for Greek shipowner Benelux Overseas. TMC’s scope of supply includes service and control air compressors to each of the two VLACs. The compressors are based on ...",
-    "image": null
-   },
-   {
-    "title": "Bidding Announcement of 173723t Bulk Carrier “SPM SHAKTI”",
-    "link": "https://www.hellenicshippingnews.com/bidding-announcement-of-173723t-bulk-carrier-spm-shakti/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:57+00:00",
-    "summary": "Entrusted by the transferor (the Seller), our company (the “Bidding Company”) is scheduled to hold an online public bidding (the “Bidding”) on the Shipbid website (www.shipbid.net) from 16:00 to 16:30 (Beijing Time) on January 8th, 2027 (the “Bidding Day”), which is hereby announced as follows: 1. Bidding Target: Vessel Name: SPM SHAKTI; IMO No.: 9344473; ...",
-    "image": null
-   },
-   {
-    "title": "Qatar Patent Expands Sulnox’s Middle East Reach",
-    "link": "https://www.hellenicshippingnews.com/qatar-patent-expands-sulnoxs-middle-east-reach/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:55+00:00",
-    "summary": "Sulnox, the greentech company delivering lower fuel costs and emissions with zero capex, is pleased to announce that it has been granted a patent in Qatar for its emulsification and emulsifiers technology. The grant adds to Sulnox’s existing granted patent protection across the Middle East and neighbouring region. The patent covers emulsification formulations for heavy ...",
-    "image": null
-   },
-   {
-    "title": "Korea to support shipping companies relocating to Busan in 2027",
-    "link": "https://www.hellenicshippingnews.com/korea-to-support-shipping-companies-relocating-to-busan-in-2027/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:53+00:00",
-    "summary": "Starting next year, support for shipping companies that have relocated to Busan will begin in earnest. The support will cover shipbuilding costs, rental and lease deposit costs to help employees settle in, and scholarships for their children. The Ministry of Oceans and Fisheries said on the 10th that it had worked with the Busan city ...",
-    "image": null
-   },
-   {
-    "title": "Hanwha Ocean Wins $336 Million LNG-FSRU Order",
-    "link": "https://www.hellenicshippingnews.com/hanwha-ocean-wins-336-million-lng-fsru-order/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:51+00:00",
-    "summary": "Hanwha Ocean secured orders worth 3.7000 trillion won over just two days. After posting its largest-ever order for liquefied natural gas, or LNG, carriers the previous day, the company announced an additional order for a floating LNG storage and regasification unit, or LNG-FSRU, a day later. Hanwha Ocean disclosed on Dec. 10 that it had ...",
-    "image": null
-   },
-   {
-    "title": "EU Parliament delays ETS reform vote to January or February: spokesperson",
-    "link": "https://www.hellenicshippingnews.com/eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:49+00:00",
-    "summary": "The European Parliament has postponed its plenary vote on the overhaul of the EU Emissions Trading System, pushing back the EU’s timetable for finalizing the bloc’s carbon market reform ahead of trilogues with member states, a Parliament spokesperson confirmed. “I can confirm that today a large majority of the political groups decided to postpone the ...",
-    "image": null
-   },
-   {
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "link": "https://www.hellenicshippingnews.com/rubio-warns-venezuela-opposition-against-cancelling-u-s-oil-deals/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:47+00:00",
-    "summary": "Secretary of State Marco Rubio warned Venezuela’s opposition against cancelling oil deals negotiated by the U.S. if they win a future election. “We would counsel very strongly against it and if it undermines American interests, they would have a problem with us,” Rubio told reporters during a press conference at the State Department. The senior ...",
-    "image": null
-   },
-   {
-    "title": "Greek industrial output falls 1.6% in October",
-    "link": "https://www.hellenicshippingnews.com/greek-industrial-output-falls-1-6-in-october/",
-    "source": "Hellenic Shipping",
-    "date": "2026-12-10T18:00:45+00:00",
-    "summary": "Greek industrial production dropped 1.6% year-on-year in October, reversing a 0.6% gain recorded in September, according to data released Thursday by the Hellenic Statistical Authority (ELSTAT). Manufacturing output led the decline, falling 3.9% compared to October 2025. Electricity generation and mining moved in the opposite direction, rising 7.6% and 30.9% year-on-year, respectively. Among individual sectors, ...",
-    "image": null
+    "date": "2026-12-11T17:05:21+00:00",
+    "summary": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.",
+    "image": "https://gcaptain.com/wp-content/uploads/2026/10/2026-10-09T052058Z_770736808_RC217KA5FP4Y_RTRMADP_3_IRAN-CRISIS-USA-ASIA-OIL-800x533.jpg"
    }
   ],
   "ru": [
+   {
+    "title": "Дананг: Девять членов экипажа рыболовецкого судна, севшего на мель у острова Сонча, были оперативно спасены.",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHQ4d0M1aWZfVXNJU3BveGFweUVldm55VVo3N2RQSFRmN1VtSWR1VE1VNHRuV2FrQmNseTB1R0hveFlGMEQtaWdkMkNqZUE4NTExbFdDdDN2VkJYcDFhYlBMTUdDdHh5Z2dUX2lyR0JVY01TOXl5SlRMeUFwVlVhc0p2b1ozOG1QZXJyekpHaDBnLVpMODM2eElySQ?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T14:15:18+00:00",
+    "summary": "Дананг: Девять членов экипажа рыболовецкого судна, севшего на мель у острова Сонча, были оперативно спасены. Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "Гигантское грузовое судно успешно спасено после того, как более месяца находилось в ловушке.",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3NRd2Q4cFduR3FJYU1Jc0o3QWw0aVZIWVVCRHhNOWRvcTNaT2x0WDFFWFhtSWprRnQ2SDdhVkxBa3pzbldaajV0Qkl0QnpIbzZPQUJCSTNHUXpmUzgyb2picC1WZ2l5eGxVNW5zejlFTlFRWjZLNHVVOTB5dUdWeTRqeEJ3MUdkQnMtRmhn?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T09:56:01+00:00",
+    "summary": "Гигантское грузовое судно успешно спасено после того, как более месяца находилось в ловушке. Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "Ранним утром из рыболовецкого судна, которое начало набирать воду, были спасены девять рыбаков.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkotdVNQeGh2RFBnalkzZVBSbE02bGlJSnhvcU03cVNwNVQzV2hEMU9WUUJGLWdTcl94RWU2bVNKV0RaMGpYbzV0TzNEOG9TeUs3M0wzZHByR3RUXzBDNzBjVFFleU4zdG5RNFV6MklVYUU2RTRLaWZabzJNd1BtVWhWWQ?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T09:52:41+00:00",
+    "summary": "Ранним утром из рыболовецкого судна, которое начало набирать воду, были спасены девять рыбаков. Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "Девять членов экипажа рыболовецкого судна, севшего на мель у острова Сон Ча в районе Хай Ван, были вовремя спасены.",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUdqOF9yaGNMeU1kaWZ1cGJJWjJFdjVLM1Y4OGQ1WjFYLURlaUs5ZUhBUUdOc0xwSU5iaXhwRFFTUFJvMV9TRjVGNV8tZ2RoeGN3bnlWOXhSM2M4bzd1Vm9kRFRyQy1QaUdTbUx0eFVNRkV5SGhHVVBPdXVpYjAwT20wYUNIaTZvS2U3SkJHdFNjQW8zRkhSZjhjSFJmV2VEa1JlMw?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T09:18:35+00:00",
+    "summary": "Девять членов экипажа рыболовецкого судна, севшего на мель у острова Сон Ча в районе Хай Ван, были вовремя спасены. Vietnam.vn",
+    "image": null
+   },
    {
     "title": "В Сарыере началась эвакуация с севшего на мель судна! 1 член экипажа спасён.",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpemktdkx6eGZ5TTk2V19GR01OUzZkNGM1REdFS3BJTDNNUHBheHR6bzJya2l4R2JSUVB3dDcwVVhkMUVobW8yNEFrc2JpNldxRS16SHdSVQ?oc=5",
@@ -109,27 +141,19 @@
     "image": null
    },
    {
+    "title": "В Килиосе второй корабль сел на мель с интервалом в 4 дня! Началась спасательная операция для 15 моряков",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ybktYSEYzSndUNmlsQ1BMcG1yRndPTFpqbzItelp6V29qY0NWMVJPUU8xMl9aeVllTTByWHlWRkNrbk9jbkhGWW9ocmFPVkJlcVI1dmlMdjk?oc=5",
+    "source": "Haberler",
+    "date": "2026-12-08T14:24:14+00:00",
+    "summary": "В Килиосе второй корабль сел на мель с интервалом в 4 дня! Началась спасательная операция для 15 моряков Haberler",
+    "image": null
+   },
+   {
     "title": "Грузовое судно село на мель в бухте Са Хуинь: предпринимаются срочные меры по откачке тысяч литров нефти.",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORktITXh2NFo4bU1TU2NKemdWa1Z2WTRnVzd3akEteXpsdkRHNkxGbGpsa2xUbDZnbDJvSDVmQ3Jqbk1MNUhjQWNTaE9nNzN1LV9GLTVHaHpFRTJqR0J6a21xd2RNMUdjanRLdGVVLW8wbWE5R0Y0X1FRdTNRREtCWjJVVWdMbzJhTWxDcHVsTW5DNGU3T0E?oc=5",
     "source": "Vietnam.vn",
     "date": "2026-12-08T07:46:12+00:00",
     "summary": "Грузовое судно село на мель в бухте Са Хуинь: предпринимаются срочные меры по откачке тысяч литров нефти. Vietnam.vn",
-    "image": null
-   },
-   {
-    "title": "Турция спасла 10 членов экипажа с потерпевшего крушение судна.",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaERsXzg1LXpPTzc1ZWlkTDVnWml1emZKMEFsSGlidzdVLURrc1VZT3dfU1ZtSjVTTHJvbkt4blZ0SjFBNXRWeE15QzZQdk9JX1ptTzlYcXBwbUNaUUEzdk04aTF3d1BjT3lqN3FidXhVbGNZNTNQSm9lanV1cl9wdlkySQ?oc=5",
-    "source": "Vietnam.vn",
-    "date": "2026-12-04T17:25:05+00:00",
-    "summary": "Турция спасла 10 членов экипажа с потерпевшего крушение судна. Vietnam.vn",
-    "image": null
-   },
-   {
-    "title": "В Турции спасены члены экипажа севшего на мель судна - Видео",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWgzR1pOemk1MW5UOFJ6RF81d2owVS1LOEQzdDBENEVPZ0xrRUZ2dmlSNGh6Y0poV0tDN0ttdUdfNVpremVtbXdkQU1fYTMyTG9STVhlRU1wUXNqQ2dISFE2OHNROXZnd0hmUkRXSGxoeEEtelVfTlhNc0dNT25EOWpGZVZtcktkeHlYWm5NQ1Z1dnIxaHBrd0JsUXNaNnk5THFkRDVIMk1LQ3h3czBxYVJ1Q2FERVc5VjIzN1NhenlOV3Z4TkxvZXozeXBvSHNzLXdNMnNtdW1ZMWViSFYxSlln?oc=5",
-    "source": "Oxu.Az",
-    "date": "2026-12-03T08:20:00+00:00",
-    "summary": "В Турции спасены члены экипажа севшего на мель судна - Видео Oxu.Az",
     "image": null
    },
    {
@@ -142,18 +166,18 @@
    },
    {
     "title": "Водолазы: вытащить с мели сухогруз Sunny Faith у Янтарного возможно",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFI0S3dRNmkyNldCeDhFV0diZnlHcmdLRzg5TFlUVmRMZUcyZE1mUEh2OWxWVnBuUWdaQzduazI3WDdGYUF5Z0Vwdi1uZVljWVZFMm8zRk5jZC1GY0E5TV9LSDQzQXc4ZGhpczZvNmpsUDN6SVNLa3lvQUVwTVRGYV9lMEZGOHY3UmhUMEJEVjhlQ003X3hLVzc3bDVKT1I0WUw1ZlVILU05UTEzamNLNk0yV0thOGZMQUhHaVZnVTNRSEhNeWZYSjE4emFSV0hlbjJV0gHeAUFVX3lxTE9aalI1bmU4ZXdrYUF5eDdNd2UxZGR5d0FOVmg3OUJwXzh2eERlbkdhLUJnczA2bXN2cXpNWC05MkJDV1VtM00wa1lCbXhrRXM0d0VlQ1Z3YXhqTmpFU1JZQnlUYzM5dnRZZHVMc3JZTzdOWUJTZ2hHTm5tUFZvcUlSdTRiNWoxX0JXZU5hbGNQZzlJNm80akJuMkRUMUdmbTZsTElhQW5EU3BRZUFUUkZRZVJHWmQxSEJOd0k1Y3NaZEVvcFp6UkRrWGZPaXhITmw1TFNwcmdqc2dyRU1iUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFI0S3dRNmkyNldCeDhFV0diZnlHcmdLRzg5TFlUVmRMZUcyZE1mUEh2OWxWVnBuUWdaQzduazI3WDdGYUF5Z0Vwdi1uZVljWVZFMm8zRk5jZC1GY0E5TV9LSDQzQXc4ZGhpczZvNmpsUDN6SVNLa3lvQUVwTVRGYV9lMEZGOHY3UmhUMEJEVjhlQ003X3hLVzc3bDVKT1I0WUw1ZlVILU05UTEzamNLNk0yV0thOGZMQUhHaVZnVTNRSEhNeWZYSjE4emFSV0hlbjJV?oc=5",
     "source": "Новый Калининград",
     "date": "2026-11-18T08:00:00+00:00",
     "summary": "Водолазы: вытащить с мели сухогруз Sunny Faith у Янтарного возможно Новый Калининград",
     "image": null
    },
    {
-    "title": "Ученые: сухогруз Sunny Faith снять с мели реально, но есть нюанс",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnM4UDRzZWtZMkZfZ0U4QWpVRTl0S3F1TG9BMzgtMFZDS2owY2RyMVhqTjNqTmVhSTZNcjVJeHBtZ3k4NE44RGRUUmRpbEdnUG5nbFBaXzZKZnpIejZfWjQ3aGRDV0dmd2xUWmZsMXdzRzJ1X2ZkYTJPN2pDV254N2lENUh0YklSek8zTW13YTJyQ2l5dmllSjRGYU5RTzgtdllBTU16djdBblU4UEF6YUo2Qlhnc05pc3B3b0t5MA?oc=5",
-    "source": "Новый Калининград.Ru Новости Калининграда",
+    "title": "Снявшийся с мели теплоход «Московский-11» пришвартовался в Якутске",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzktQkdNaVMwaG9HSmFOMzlzM0tWSUV0bDRxcXVpM1dWSTRucEhvNmpkQVE0eExDeDEyeVVLalRrQVpRT2JjNFphbGFDbnhaeDlRWmczdWJRMWNDdzdESV9qOEZmQjFobUNONXJRcEZHUjBQcEJpTXB1bVB3VFF4Wkd2VndHZzhBcGRoa1NOT01BUEVrTzBfR3JheWZRQV9ULUMtNHlQVzNkQjFPN2Y3MjBR?oc=5",
+    "source": "Корабел.ру",
     "date": "2026-10-21T07:00:00+00:00",
-    "summary": "Ученые: сухогруз Sunny Faith снять с мели реально, но есть нюанс Новый Калининград.Ru Новости Калининграда",
+    "summary": "Снявшийся с мели теплоход «Московский-11» пришвартовался в Якутске Корабел.ру",
     "image": null
    },
    {
@@ -165,35 +189,11 @@
     "image": null
    },
    {
-    "title": "Грузовое судно село на мель из-за шторма",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvM19EOTFJUjI3Rlh6TFQ2OE1HTmE1Nnoxa0JYMlNnNld2Y01ZQXRTNVVLUlVCZzNCeGlBOEhaVlN2cy15VUJUeDl1MEpfQzM3UWFIbnZrc0h1ZDB5OGF3RHBhRm5OZVR5MGtMc1d5c0VnZ9IBd0FVX3lxTE1Bdm1LY01KRl9ydUE3ZkVod0lHbWJ1OGUtbUNLem1WdWdneTVVZDE4MkE5b2ptVDRYdjUzSjJ3OF9GcEljYTlvZlRETzNheUluMU02Qll5MWItQjVTYTU2eTRYcG5HZ2NSUThxTkI2Qnh3RHpFZmhN?oc=5",
-    "source": "NEWS.ru",
-    "date": "2026-10-09T07:00:00+00:00",
-    "summary": "Грузовое судно село на мель из-за шторма NEWS.ru",
-    "image": null
-   },
-   {
-    "title": "Раскрыты детали операции по снятию судна с мели во Владивостоке",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmtaRmpqVEZoeHZvSWM4TG1SekRmS2txR0x5RFgtLTNZNlhNR0wwOGIxNGFVT013Y0xtS1BYTGxmbDhfQmxpWlBkdnhXazhudFdiUDdYMFR5RWM0U01PcDRKaUg3aUl2NnM0ci1Wbk5kMmZVX3A2SDZoV2o5ajVqcEp3RU9mcFprc3RBZm16c1JFQ0tHSl9PeDNlTnRNeWfSAaQBQVVfeXFMTTBqWHlFZHZwdWUzVk93V25VdHg5NkxpbmZRV3Zfanp1TkVhbjNsZTFzUW9vWHdQZXJ1YjVOdzFDc20zZHQ1WUV6cG5lZVI3WG50UTRmaHItbkxJb3hiV0dPS1VfWWdMcTR6SUpINHE3QVVQLXpQMGp2bzZBLWp2WHVVUmxRdE5aTHkya3pJWkVienZueU5ubS1Ya0dQcElrUVptSXQ?oc=5",
-    "source": "NEWS.ru",
-    "date": "2026-09-11T07:00:00+00:00",
-    "summary": "Раскрыты детали операции по снятию судна с мели во Владивостоке NEWS.ru",
-    "image": null
-   },
-   {
-    "title": "Захватывающее спасение севшего на мель судна: в ход пошли ракеты с линем.",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ub3dvSG0ycllvSERCcFlyZTFFV2d6ajRfTjhLQk1lcDFVcEFGY0FFb25YQ3U3YzZsQkh4V2FwbWp3emY2cWhwSnVmZF9fczJDOG5lZUNKbkdYQQ?oc=5",
-    "source": "Haberler",
-    "date": "2026-05-01T07:00:00+00:00",
-    "summary": "Захватывающее спасение севшего на мель судна: в ход пошли ракеты с линем. Haberler",
-    "image": null
-   },
-   {
-    "title": "В Усть-Луге сел на мель нефтяной танкер",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RUkdTV1k1MkxHaU1CWDZGTTlLT1JKVUFRNTN3VG1rSEJsMGtCYzMycjN5SThRVmJYN1dLamx3MDNWOXRsWnZmSU9zTnJVcUlwWi1IUHF5cw?oc=5",
-    "source": "ФОНТАНКА.ру",
-    "date": "2026-03-04T08:00:00+00:00",
-    "summary": "В Усть-Луге сел на мель нефтяной танкер ФОНТАНКА.ру",
+    "title": "МЧС: информация о буксировке судна Sunny Faith не поступала",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDFodmVuWFE4aWpHSzlWRW9pay1rOUcwTmtOT2kzUlBFcTNrWnFONjhLaFN0UUJnNVFvWXRwM29qcVNUeG5CbV9TQjhqV1I4SHlRYkdrLWdyT1Q4Z0ZsaVZnXzY3cmJTTURTLXItekFWd1hsMWRIUm5GMFJwNXFiYUhMR2RxTkFEaTB2eDUxQkQ5TzVsWUl6aHNGcThwY1d1ZmxSVU5fVHgzV2oxaVQ5WXdzeUdjQWZnYktqSmlqU0NXM0tOY3c?oc=5",
+    "source": "Новый Калининград",
+    "date": "2026-10-12T07:00:00+00:00",
+    "summary": "МЧС: информация о буксировке судна Sunny Faith не поступала Новый Калининград",
     "image": null
    }
   ],
@@ -234,7 +234,7 @@
     "title": "清除十二载碍航“礁石”——长江芜湖航道处协助完成“华远668”沉船打捞",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10NktCMlFmY196YmRIQVpacG1kWjE5RXRTcXVCTHpxNXduTXlkSndJYmw1eVFhbHhiWGVWNlhyT2JuSXlQSDNUN21kNlNCSndKeGpRRQ?oc=5",
     "source": "中国水运网",
-    "date": "2026-11-12T08:50:04+00:00",
+    "date": "2026-11-12T08:00:00+00:00",
     "summary": "清除十二载碍航“礁石”——长江芜湖航道处协助完成“华远668”沉船打捞 中国水运网",
     "image": null
    },
@@ -263,6 +263,14 @@
     "image": null
    },
    {
+    "title": "Goslar号沉船打捞进入实质准备阶段：清除障碍，提升苏里南河航运能力",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3IwcXVLeWRaSWdmUjRGdlc3NXlyb19VQkFzMjNmVWZDTmVUd2NBMkZ4amVmUW5jeWFIYjJtUjVfaVRUcC1xWVE0SlptcHlfdWoxQkl1Q0JJR1dNcF9n?oc=5",
+    "source": "华人头条",
+    "date": "2026-06-30T07:00:00+00:00",
+    "summary": "Goslar号沉船打捞进入实质准备阶段：清除障碍，提升苏里南河航运能力 华人头条",
+    "image": null
+   },
+   {
     "title": "独家连线挪威海事博物馆：载中国瓷器的沉船打捞一度保密进行",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pRWhuOTAzMUVNSzhkWmtsbTNHbkZiRnVUamFkUkY1OGJTNTBxWGcxTnFNV0p2RkdjYlYyOG43N3FHSmlCY05saGNrNVRLQi1qNXc?oc=5",
     "source": "Sohu",
@@ -272,10 +280,10 @@
    },
    {
     "title": "挪威深海发现一艘18世纪沉船，打捞出大批中国青花瓷",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wTTR6SGVGMzlTZ0hlX3hfcllTRnpOSHJEVVQ4YWI3TjJCR2doYnN5R3hVZEJzc2lMcEhQYWozbFNGZjNPNVhja2RVWGZsVnFZWWo4aE54Z1piX0k?oc=5",
-    "source": "极目新闻",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYcVA1Z016NG5NdU9uU0Z3T0lnMjhtMUwyYjFFeHNqanJKQTZDenhHbEU3MS1MRGktLXYtbUp4ak1EMW8yZUJWbkZjMFRKZHlibmx4ZHNB?oc=5",
+    "source": "搜狐网",
     "date": "2026-06-02T07:00:00+00:00",
-    "summary": "挪威深海发现一艘18世纪沉船，打捞出大批中国青花瓷 极目新闻",
+    "summary": "挪威深海发现一艘18世纪沉船，打捞出大批中国青花瓷 搜狐网",
     "image": null
    },
    {
@@ -285,17 +293,25 @@
     "date": "2026-05-16T07:00:00+00:00",
     "summary": "日本广岛船舶拆解厂火势仍未受控，起火2天出动3辆消防车、1艘消防艇及海上保安部3艘巡逻艇参与灭火，约650人紧急避难 川观新闻",
     "image": null
-   },
-   {
-    "title": "日本广岛船舶拆解厂火势仍未受控，约650人紧急避难",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQUxweF9KMVBfbnlNWVE1X3M4Zm0yX2IxUXlkYU81UDFhb0Nia2ZHaVYwMDVPQXRsWklGcXhwOEhkRDU1SXloOVN0cWpTekFDMDNLc3hn?oc=5",
-    "source": "Sohu",
-    "date": "2026-05-16T07:00:00+00:00",
-    "summary": "日本广岛船舶拆解厂火势仍未受控，约650人紧急避难 Sohu",
-    "image": null
    }
   ],
   "hi": [
+   {
+    "title": "ह्यू: वीटीए नेपच्यून नामक पोत को फंसे हुए स्थान से खींचकर बाहर निकाल लिया गया है।",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOC1oZFAtdGdOaER2TkZIMkx2ZUFhc182Ulg4R1RuSkpROG1naTJpcktqZFBxYVJHRTNHSTVMVVRuUUdQZ1ZsV2t1WjJFRGFicFE3SHFUNUtuSDdYdjVieU51OUY3Q1hIWXVOMkdnTmg5UG1oc3o5bktiVUVfUW1NUEp4VQ?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T05:43:17+00:00",
+    "summary": "ह्यू: वीटीए नेपच्यून नामक पोत को फंसे हुए स्थान से खींचकर बाहर निकाल लिया गया है। Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "जहाज 634 ने संकटग्रस्त मछली पकड़ने वाले जहाज को कॉन को बॉर्डर गार्ड स्टेशन को सौंप दिया।",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1N1TlBCRnNiS01IS0QyNGVlZUsxMl9KSDQyRnltSmxVYmZjYlczMnRqLWhyQ3lYRHl1WW9JMlVmMnlGQ1lxbzcyX0FobzNGRW9BSGJ5OFRxcTVCeVJLVWx5c0R4dFE5eVZhY24yZGtlc25qZXJiV1lfeUszR0pwT05TQmtjd095Q2hJ?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T03:43:56+00:00",
+    "summary": "जहाज 634 ने संकटग्रस्त मछली पकड़ने वाले जहाज को कॉन को बॉर्डर गार्ड स्टेशन को सौंप दिया। Vietnam.vn",
+    "image": null
+   },
    {
     "title": "36 घंटे बाद जहाज़ के क्रू को ऐसे बचाया गया तुर्की के इस्तांबुल तट के पास फंसे एक जहाज़ के 10 क्रू मेंबर्स का केबल-वे के ज़रिए रेस्क्यू किया गया. जहाज़ के फंसने के 36 घंटे से ज़्यादा समय बाद उन्हें बचाया जा सका. अधिकारियों ने बताया कि तूफ़ान के कारण समुद्र या हवाई रास्ते से जहाज़ तक पहुंचना मुमकिन नहीं था.",
     "link": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxQUGgtbW43SkMzU213aDlGcF83UjZvdV9xVjlxQnk0cktINmZfazZmckV4OW5iOE1zZnY0MVpzOWVyNG1wb05NRUpsNEZldHlGZEJjQVhpRTdXMTlydEJHVDAyQmlLX28tdmtFdWlQZWdDbWJYRFV2cUNKR1lmNWllWUY2VW9vTXNVTlJDUDFYZ1FPNl9YcUFkMUUzQ0dEcWNFYngyaHpXUTI0dmVlQllOcnY0S1RYbk9aUDJGZlNqTmlIOEhQcmhRTVFCV3JWSzlZMWM5aVJRU1ZQcE1abktaOUFDMUdTcUx0am1LbUQxT3ZQNG9Lekdwc2ZTUzZKSHdaeWlIR3ppTGZjZDRMOGtyZVdnYmFOWlJDVE8tcS1uS19xZlpueEx3MTBkX0RDUWhSU0U3Z1JVZkNLbGR3cHlHbTZrRjRMVXNoMWZxclhuQkFMcWZWZ3YwczBFand2endZSWpoNGtlSDRWZUdRX05STUpYaFhKLVJDemw3bGFqTEl2czhWdllqX2Z5cWNJNHRSUVZBS0ZXd1ctdzdlMXplN1k0a2xIWVBpSkZwc3RpRU1pQ0pMcXY5T3h4M091RTNfcEVuaUQ3V19XUl9WRjk3RDVWQmpaUzRwVHFZUUtpRVAzUlRvOVh1aHRXYkt4TDlkY01XVlFHWVBBU3VOSTRINEJ3b1dDOWFqN0RzbWhjZ0RfX3l2RlRBQ1B5MndkM0dGLTNIMEdSMEplZXVEaFpyTjBWT0lPV19QekVIWVprZmtIZjNDc1RDSFRockpCdTVUNWZSRHpfd21DcGNBMjFtSjNJWHFSRFQ5MXBFZVFnaDFzbVJoYWRBUm9mTGlUalA5QktxUVJrRmw1cmRMbk41ZzV4RDdnQk1jcHpOSk1lX1BUT00tay0yYlByVGw3TXVEaFE1ZUxiZ25GazRKMnc1NUNuT3p1RE5sZy0xTHk0dWw5VEVJT3ZEUld3MTh6bnNWWXJpREpBZ3JYQ3R6ZmMtNk1BZ1BhdGxNNDhqT0dsa3lrNmJiSjNaVWd3a3B5X200NVcwOUUydElsYXdzNnZXQ2otZzNmUVNUc3ZNZHlFb01lYUNPczZoc0g3QnhYUFA1US1POU5ZbDN3RnEweWMzOTVrLV9fRGJDT3FwSE1BUXNGOFl1UHc?oc=5",
@@ -305,11 +321,11 @@
     "image": null
    },
    {
-    "title": "India.Com - Hindi. . जहाज में झांका तो हुआ बवाल, आई सीक्रेट कॉल, बाल-बाल बचा भारत ! #chnabangladesh #india #pmmodi",
-    "link": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOVjJ5WnEtdXozNUR1MXdrb1dCaU5VZXBuWkxyRjJZbXhmVUxZdEtLS19sa1Z0cDlmT1VWd3BYV3JMNVRTbUJOMU1hY0NjcVM2bWRReDhIaXd2NV9RSTV6QUZ2QVVZRzh1Wk51YnVUS292d0I5OTVTR3hfOWYyYVJnQ2luRENXQWprbnNMT3hGYThNbTgwZ2FFZzBtM2FKQlNyZ0E5MllybG9GbWVxamc4S1UyUWpKMHpYdS1MSTAyV0NwYkFyZmJrSjZKcGVsaHplOUR4YUpWZkhBd2F4bE1HMzh2VHVJUGxZQTZJTjdrT3A5SVpWZlhJVUFCSDdRaGJfUWl0TFRjN08xV3dOSE1VYThJeVV0TWZyNHE5VEswVEduVkkwUDJpZFNpbUQtNFpNcGVaN3ZtcXJVUGhqT1FPb20zTnpTTmE2YWFoaXRHcXdBSVVacUxxbGZueHFlYW1kOHNldWVBU3l6WTVWZEJQZTNSRnBxTjFvajRnbFIyRkhDVmJiTVRSRnozTXB6dzZhd0ROTUxQdzllRlpjbERtZHRFaHM4LXMzVklPcVY2NDVTakRlSURYaFpYVFFvV1h2WHZRUDRNV1BfeHc0VG5CQnd0OUNIYUQxU3JxbGRZcEhBNjhScm5HaEJrY2Q4S2ZGMWVqX2FPVkdpajNycVZvenZ3anVGOUtDN195RUp1ZGdoMjRqV2VRRVk5OWktZlhrNXFnZTljcEZ6SVhsY2tyWDJHU052SnZ1WThSNGVZUXNCZTBRdWRvRjBZZGVXRGZCTHVkQ0NLdGQzNnJtMGVVOXRvdGNaeWU5Z2w5dzN0cE9QcHZQS0ZvbEtIcWlzZEs5dGMwT0wtTXpUVjNMQ0JCcmx5Nkh1Sm8zd21Hb3ZiUDhaeEMtTmIzWG12ekdlN1NCenZvcjZIa05TakdmRUV6cUtGMDVzUQ?oc=5",
+    "title": "जहाज में झांका तो हुआ बवाल, आई सीक्रेट कॉल, बाल-बाल बचा भारत ! #chnabangladesh #india #pmmodi",
+    "link": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOem1BUlRjZjRHbkNvM0tpZ1VnMzJJZmppaWlfNWVtTWF1RVBha2xjeE9ZUnp5SHhkbmZzaUhTTjR6Y185SllZLW5mOUZBNzR4SG9hLTZRaW45Vlp6aWFOYnFvOExyS3p0WEx5bVg5TVdab0JWWExRdWZyaFpqWXZEVHFRcGZ5NTgzN1IySmtFakNqRVB0RURXYzN1LTcyVl8ybTJwZjhIWHdtcFpUa2pFcWpiZ2pndHN3QkpqaWxuTnI3bmJ1OXJEOTJhUnMxWXphYjlDbUVHTVpoX0J1VnpOUFlYS1FlU2d1S2t2b19zSnIzT2M5MGYxYURBbkJIMEZSQTZRTmVnTzFpc2ZkeUtQTEt5WkY3dm5PY2RMV0RyOWczeEVCME9JcnhDUEkzSDh0R2JrTFlTeGZsMmkwZm9vQjVSWFFzV0h3YW12d0c5X3g3UmNBUFVvRUh5Wmw5Uk1SNm1GLTRhcmhTNjB6ZmhQRC1WeWhUYjVEY2lsQjMxQUg4UkdQend6NWFNRTYxVXZvclh2N1hfX0VYeWVLa0NSa1FiY0JvcW9lQTF3TW1Da1VzbmdxN0JoUXI3NnhQdzhkVHBJc2l6MnQ1a1p6S0tnZFpaM0U2ZXZoRnBMb2M1cFJ0aUZpaUhOMHhldjBXSG1HRHRFX1VBNkNXWkFLWjJvVFNjTmFSa2VMOFpzcWtWcmFJUGpRb2V5c0VFVHVCQTE3WmpieDZJMWg5Y01nYVM5d3RqMTlUdUZfTktuSVNQZGlVdkN5TFJoNk1uVlRYTHd5WmVhQ0lEZ2RPQlc0QXdwWk44TnJOcDJYTTBQQjJ1ZVBJVDc1UzZFRU9vN2QyMGFjWnhIVF9GdDlXcHRPaEdUVW4wWDJpcUhWdUN6aWNpeHN5Yjc1bFVrNGRmUHMyTERMWGItYndLdXNYUF9lWnZWWHRfLWFNUQ?oc=5",
     "source": "Facebook",
-    "date": "2026-11-23T17:45:10+00:00",
-    "summary": "India.Com - Hindi. . जहाज में झांका तो हुआ बवाल, आई सीक्रेट कॉल, बाल-बाल बचा भारत ! #chnabangladesh #india #pmmodi Facebook",
+    "date": "2026-11-23T17:45:20+00:00",
+    "summary": "जहाज में झांका तो हुआ बवाल, आई सीक्रेट कॉल, बाल-बाल बचा भारत ! #chnabangladesh #india #pmmodi Facebook",
     "image": null
    },
    {
@@ -375,25 +391,33 @@
     "date": "2026-10-06T07:00:00+00:00",
     "summary": "Black Sea में कमर्शियल जहाज पर हमला, बाल-बाल बचे 3 भारतीय क्रू मेंबर, 2 विदेशी नागरिकों की मौत India TV Hindi",
     "image": null
-   },
-   {
-    "title": "'भारतीयों से भरे जहाज पर रूस का हमला, कप्तान की मौत,' यूक्रेनी राष्ट्रपति जेलेंस्की का दावा",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUlVrMTlfX2dha0x3a3VqSnh3TnVXR19Ua0JFSlVIX09VbTB1bUZPMVB4ZHdIQ180VVM3djJpU2lyNzh5UTA2ZmxGeS03VWdQMDlLWjZnR2laaklnR3JWV1BwWjQ2Smw2a21rRmVDTFZxV1Q5T1VDNVRoZVlRSlhMd1NHcGlScFV5SG1yZE9UcUV6azhmQzVXbU96QzhnRUZoY25JcnhOeDZTc2tLRW95NFVHVGJGR0hoMkxwTGpMN2hoOTNoQUI3TkRtN2VyMUdENWRDSnBMY2l1U2lrNjFHNXUzMF9IQzR3WGVHQUhBRU5DV0k5REoyRUxUWElhdkdBRUHSAYcCQVVfeXFMUFJhM19nOExCOC1xa3FGdjl6eTBrSDJrdFEzekZhRnNjRVRJd1daRTkzTTUzREFhWXE0b1pGaUdNZDV2d1A0RVV4MGF6MGxEdG90cGhrY2tjYV9LaEdQQzdMQjZrV3pQRzFKay1PcnkyRnpSTk5xMVo3Tl85NUtlLVhzSHBPZnRFdDhoZ2dtbHFXdUhYQnFzU3Z0QjVfSjFiQjhPdlBpLVE1LW5UWmZxaTZ0d3J4OVY5SmxkazFSSEhEWElITnQ2V3RBejJfRzhXS2liNE9leUthNkJuV2JSMzE3WTZzMjZGZFl1amhTSVU4OXRKZjNGbWNIMHZKdi02OVlJaWh1Xzg?oc=5",
-    "source": "Navbharat Times",
-    "date": "2026-10-05T07:00:00+00:00",
-    "summary": "'भारतीयों से भरे जहाज पर रूस का हमला, कप्तान की मौत,' यूक्रेनी राष्ट्रपति जेलेंस्की का दावा Navbharat Times",
-    "image": null
-   },
-   {
-    "title": "'फारस की खाड़ी में 6 भारतीय जहाज मौजूद', होर्मुज क्षेत्र में 4500 नाविकों की सुरक्षा पर सरकार ने जताई चिंता",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYTNjNHV0ZVpEZ0JBQzFYZlVtRmdsdkpGUVN2RFFScVN2RmFrdHdfaDlWdGdXdFJTNGtqc1ktdmgyTnQ0ekJLcVJ0LUwyRVl6YmQ2VW9xY0I2ZnRPZkNVcHI4S1FNRTEtbFFBeXkzWkFjX2J4OUdqN2RHLXpNQ3hmeU9YVlVFVkFvd21EY3dSMERnQldIVDAxTEhla0VISTZaX29yeDFaZ00xUUd4bHlEc2JTYkRYR1VpaW5ya2NjRXVRQQ?oc=5",
-    "source": "Jagran",
-    "date": "2026-09-29T07:00:00+00:00",
-    "summary": "'फारस की खाड़ी में 6 भारतीय जहाज मौजूद', होर्मुज क्षेत्र में 4500 नाविकों की सुरक्षा पर सरकार ने जताई चिंता Jagran",
-    "image": null
    }
   ],
   "bn": [
+   {
+    "title": "এক মাস ধরে আটকে থাকা ১৫০ মিটারেরও বেশি দীর্ঘ একটি পণ্যবাহী জাহাজের উদ্ধার অভিযান সফল হয়েছে।",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3pJT0NHMktWX0Z2aXJwUFlYRU1yRG1OaVd0QUhxMDJtTG1MOC1PU0U3cVZwTkxGdmpfNjZmLTZMMV9iM3RjZVVpWnRjS2p3V0d5SFY3SUk1bHh4ZmZmUGNCWnFMbXhjd0dudHZlblFpSE5EeW5HUktnQzk5bEVQZGx3Nkk3YW11LU80LW8zQkdmUk0?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T10:40:18+00:00",
+    "summary": "এক মাস ধরে আটকে থাকা ১৫০ মিটারেরও বেশি দীর্ঘ একটি পণ্যবাহী জাহাজের উদ্ধার অভিযান সফল হয়েছে। Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "পণ্যবাহী জাহাজ ভিটিএ নেপচুন চরে আটকে পড়ার পর পুনরুদ্ধার হয়েছে।",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqRlRrU1VENzBoYzhvRHlhX1Vjb3RZaE5KaEFDSGFFUDNfV0hlMV9PeFZJbkRGRkZSMWdSbmdfU3lLQlVYX1FEcWxxV2E4eFlSRkJaV3lTUl9WWEtuU2hDV0puVFBNVk1PMEVF?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T03:44:21+00:00",
+    "summary": "পণ্যবাহী জাহাজ ভিটিএ নেপচুন চরে আটকে পড়ার পর পুনরুদ্ধার হয়েছে। Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "জাহাজ ৬৩৪ দ্রুত সমুদ্রে বিপদে পড়া একটি মাছ ধরার নৌকাকে উদ্ধার করে টেনে নিয়ে আসে।",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBLVd1ejlLZkZsOGV0bVctQTliYWY1M2JYR3hiZFdOY3FpRVE3UDBZMFYxZU40djlINUR1bVpsRXR0a3hSMWhyVlh4Tjg1bXE0TEU4cWZKc0xJMk5YenZRVUxXS2IxQmN3cFlXQW9pYm1xRXFEWS03T0haaDFNMkU?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T00:21:36+00:00",
+    "summary": "জাহাজ ৬৩৪ দ্রুত সমুদ্রে বিপদে পড়া একটি মাছ ধরার নৌকাকে উদ্ধার করে টেনে নিয়ে আসে। Vietnam.vn",
+    "image": null
+   },
    {
     "title": "ভূমধ্যসাগরে ৯৫ অভিবাসীকে উদ্ধার করল ওশান ভাইকিং",
     "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxPbzU5SF9wM1pHdnFsLW9xb1gtWXg2eV9FRnMtQnpBajNnRmlBN2hmUXV5VlIyLWxDNlMzcTNVUVVRTmZEYnoyMVdieml3OWFXSkFVNFhNYTlLb0xabE1BNXVISmdRUFBiLXZwYW4xc1JXaFhBb1JoZzFQcThaTXZsNjYxVGduclNWMXBTbG00SW5UZUM0VVRHM0dsM1lKZV92Z1d2bDRvVGRfb0habTRoV1pqeEZaTzFfSnlXQXVkaEVLN1N2WkhzMHFVTUU4UUVseVNmRmVDcWFRUkN3cVV3RUtDanQyWVJOZURxdU5rTWJGVVRlZ0NwUVYxcGJsbE50UnN2WUVRN1hMUHNTOXFtR3Jja2FwclVrby1xNURzUTdKUEpib3VQVTkyQktXZ29QWlpna2dWc0lzSlBvTGZEeks4enF6WlVuazQyZU8wTlROLVlSaHlDbk1GS1JWOEpqNzBzRFlpbk42RTR6UFFPd3d2M1JTYm94cTBYSF9hTGxaNy0yUzF1NzFjVXo5VHVuNk5yMDBja3VDd3kxSVY4amdlakJVUG94RHN4UlVwREFnY0lzTVZrYVBkRXI5MjAzbUEyaWNxMzVmbEdvZ1A3cXVuVDEtTGxfSURjT2JfeFlNbjdvT3VtTVVTUy1BdmR1a3k2T0o3Y0FJMnBHZk54YUc1M3A4UzJFYWt5V1N2T3RWb1pZOEN1TGtON2ZwdUNqSmhPZDln?oc=5",
@@ -435,6 +459,14 @@
     "image": null
    },
    {
+    "title": "জাহাজের হাতে মৃত্যুর মুখ থেকে উদ্ধারের ঘটনাটিকে কেন্দ্র করে একটি চলচ্চিত্র নির্মিত হয়েছে, যা অনলাইনে ভাইরাল হয়েছে।",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEpaQlVDakxyYVFkNnJiU0NrS3dPczlSRThBV0h3TGFzdzg4TXluR2dSVk1vQjhXTlU0WmFoa095VEhvVnF6RkN5OElkUXRqbERPTEVtSGJzTHdmV0p1YXI3SFRITm1yWUlnTS01MHNEVEhpZUdxamJOVXlCZTJ1YmFzTHN4ZzFhLXp6ZWlFdjNweW05czRlMjBtaGdpdw?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-08T08:00:00+00:00",
+    "summary": "জাহাজের হাতে মৃত্যুর মুখ থেকে উদ্ধারের ঘটনাটিকে কেন্দ্র করে একটি চলচ্চিত্র নির্মিত হয়েছে, যা অনলাইনে ভাইরাল হয়েছে। Vietnam.vn",
+    "image": null
+   },
+   {
     "title": "ক্যাট বা-র জলসীমায় প্রবাল প্রাচীরে ধাক্কা খাওয়া একটি পণ্যবাহী জাহাজকে উদ্ধার করেছে হাই ফং।",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYlB6eHZKYXpoX1JqSHZnVnlUVGZxbmhwR0FqclpCY2ZBc1JGeXNoNkw0T0M0d003V3FVUEFLZlF2Q29CR2dzcEdZcTR0LUFKa0NWZll4V2VBaXVRdmQ3RlVjb2FkZjlXOE9FeEpXMVc1eGE4aVlCT1pwbEJvc2tkNTdPN0M3a2huTmo4OA?oc=5",
     "source": "Vietnam.vn",
@@ -443,51 +475,19 @@
     "image": null
    },
    {
+    "title": "সমুদ্রে মাছ ধরার নৌকা ডুবে ১৬ জন নাবিককে উদ্ধার করা হয়েছে।",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHNPMElqTFd5V0hTMFFyUzZ2dlpHRFZIZk81R25Od1FhTzVrSldac1gxMTFSVkZiQ0FFZHcwNmpObDBsMW1QQm0weHRkbEVzM2hCd1dyWjhLTzl2THNyY2VoLUh0MndtaTNRbllUSVJzRTZvME92TGg3NmhPQTVoS25B?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-06T08:00:00+00:00",
+    "summary": "সমুদ্রে মাছ ধরার নৌকা ডুবে ১৬ জন নাবিককে উদ্ধার করা হয়েছে। Vietnam.vn",
+    "image": null
+   },
+   {
     "title": "হরমুজের কাছে জাহাজে হামলা, ২৫ নাবিককে উদ্ধার করল ওমান",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XcmlGVWdWVWpEZS1EVW0xUDNSQmZjVTJjcGZaRWdYdXlLR2paZ2w2eHctdDRkQ0VZQjMzZUdBRjRDeG5RV2lTZUxDMGJWQ1Zx?oc=5",
     "source": "Gulf Bangla",
     "date": "2026-12-05T03:37:33+00:00",
     "summary": "হরমুজের কাছে জাহাজে হামলা, ২৫ নাবিককে উদ্ধার করল ওমান Gulf Bangla",
-    "image": null
-   },
-   {
-    "title": "তুরস্কে ৩৫ ঘণ্টা পর জাহাজ থেকে উদ্ধার ১০ নাবিক | চ্যানেল আই অনলাইন",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpNTZWQm5CUnVJV3VfdUpMbUg4eWg4WVFVZlR6d2VFaHlaTlR4Z0wxSUtzUnlZb3hXd3pUQmJXTVJ0S2U2M1lxbFF5RnNxeXRmYlRxQjEzaGg3Z002Sk84dlRtMlBtajlNWkRNdFFn?oc=5",
-    "source": "Channel i Online",
-    "date": "2026-12-03T23:39:40+00:00",
-    "summary": "তুরস্কে ৩৫ ঘণ্টা পর জাহাজ থেকে উদ্ধার ১০ নাবিক | চ্যানেল আই অনলাইন Channel i Online",
-    "image": null
-   },
-   {
-    "title": "ইরানের পণ্যবাহী জাহাজ ডুবি, নিখোঁজ ১১",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2Q19NSXdjWnlscE9OYXdpYlNhOFdFY3hwWGNUOEJDdUduNTR2LXRlNkZpblZfRmRobGsxaTNCemtCVXE5amN0cGRGRldhaHVaZmNvblVTWEhfSERDZFhMbk1Ybw?oc=5",
-    "source": "Jagonews24",
-    "date": "2026-12-02T14:12:06+00:00",
-    "summary": "ইরানের পণ্যবাহী জাহাজ ডুবি, নিখোঁজ ১১ Jagonews24",
-    "image": null
-   },
-   {
-    "title": "মিশরের উপকূলে রাশিয়ার একটি কার্গো জাহাজ ‘সম্ভবত ডুবে গেছে’",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFY0lybU1XekdCc19oNGhZai02NEh1R3cxN2JuV0plVkFBSEkwQVJGNXFmX3MycWx6OW5nZ0xjRTV0Z1BzS0l1dXNncUU4aFlVOU5vc1pjMA?oc=5",
-    "source": "bdnews24.com",
-    "date": "2026-12-01T08:00:00+00:00",
-    "summary": "মিশরের উপকূলে রাশিয়ার একটি কার্গো জাহাজ ‘সম্ভবত ডুবে গেছে’ bdnews24.com",
-    "image": null
-   },
-   {
-    "title": "হরমুজ প্রণালিতে জাহাজে বারবার হামলা, ইরানের কৌশল কি ‘ডাবল-ট্যাপ’",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VaFFnVXQ0NnpRNWJKVklMMTI5aF9hZ0Q3dndrYjQ5c0FENjhvdEZoYzVld0NmTHNGOUgybUpmMVVfVEtlN0NQQkpLakp5c1RwcFlRWg?oc=5",
-    "source": "বাংলার আলো নিউজ",
-    "date": "2026-11-30T13:48:10+00:00",
-    "summary": "হরমুজ প্রণালিতে জাহাজে বারবার হামলা, ইরানের কৌশল কি ‘ডাবল-ট্যাপ’ বাংলার আলো নিউজ",
-    "image": null
-   },
-   {
-    "title": "বালুবাহী জাহাজ থেকে নদীতে পড়ে নিখোঁজ, তিন দিন পর উদ্ধার চিকিৎসকের মরদেহ",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcndUVmVzWVM0QkVNMUFwYjFfVFhDV3Bnby1uaEFNUmtrVkZYSTlUQWc1WWM4b2h5UERmZ1Bnd2wwNHFzbnhaTTU5MUNTX3RnY0kybkpNalZ6R3oxVGJsNHVMVDZXZ21UY21nM3NWeGhvOTlLc1lPQ0M2WmVSTlJzT3J1RTd5OHpyZ2s5d1VJbWhPNC1IYXI4SUZab2NDM0Q4MmxiekNERjdMZVpSRzhoVUUwNA?oc=5",
-    "source": "ঢাকা ডায়েরি",
-    "date": "2026-11-28T08:00:00+00:00",
-    "summary": "বালুবাহী জাহাজ থেকে নদীতে পড়ে নিখোঁজ, তিন দিন পর উদ্ধার চিকিৎসকের মরদেহ ঢাকা ডায়েরি",
     "image": null
    }
   ],
@@ -506,14 +506,6 @@
     "source": "Kreiszeitung",
     "date": "2026-12-07T13:56:07+00:00",
     "summary": "Schloss aus Schiffswrack geknackt: Wie ein moderner CT-Scan den 400 Jahre alten Code enthüllte Kreiszeitung",
-    "image": null
-   },
-   {
-    "title": "Opern-Saison in Mailand: Die magische Werkstatt der Scala",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVBzVXEyallFaHNjUVFGeTNPeFozM1lFT0k5ZHZjWGZKak5oVVF4Q2NldlpWLVZVTC1tdjNGUDVfTmVLWkVYbDZxMWRJQkN3OTY5Q04xQ3EzSHpZUXRISVJpWXFMTHRMbDhPVDN5QngwTThUSjkyd3ZGcEllQURQOVNYSnBmZ3ZVUV92X2tXY2FwVFk5TjRPSFMxTDUtSVZOUFVhdmdKcEd6MVp1VkxVS1pNUlZaY0hzU1o0b0NFVjA?oc=5",
-    "source": "Kurier",
-    "date": "2026-12-06T07:04:08+00:00",
-    "summary": "Opern-Saison in Mailand: Die magische Werkstatt der Scala Kurier",
     "image": null
    },
    {
@@ -587,6 +579,14 @@
     "date": "2026-11-18T08:00:00+00:00",
     "summary": "Badegast entdeckt jahrhundertealtes Schiffswrack vor Mallorca – Fundort bleibt geheim Mallorca Zeitung",
     "image": null
+   },
+   {
+    "title": "Schon wieder Schiffswrack am Strand vor Norderney gefunden",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3ZBZjJLM0ItWUlfV1g2UDhEdXZjMlNLSTR2QWQzLWFzX3V6dFBMblQ1NXNNMjdaOXYyZDVWQ0dQZ193RmNtdXhZb0xZMXdRRXR0SWtxcHN5WS0taUc5RzVqbUlwNzQ0RjFBd2dKWjFPclVKU3dhb3pYR0JqdlE4ejItRWI3S1V5UXNrTnZVek8tMEtaZGpVX2hVcGQ4Qm5DZ3pfelhLQlNlYUdhT1RqSkd3dXU?oc=5",
+    "source": "NDR.de",
+    "date": "2026-11-18T08:00:00+00:00",
+    "summary": "Schon wieder Schiffswrack am Strand vor Norderney gefunden NDR.de",
+    "image": null
    }
   ],
   "fr": [
@@ -596,14 +596,6 @@
     "source": "Slate.fr",
     "date": "2026-12-02T08:55:05+00:00",
     "summary": "L'épave d'un navire de guerre australien disparu depuis 128 ans vient enfin d'être retrouvée Slate.fr",
-    "image": null
-   },
-   {
-    "title": "Autorité navale roumaine : le navire Mariam M, frappé par un drone dans les eaux territoriales de l’Ukraine, s’est échoué dans la zone de Vadu, dans le département de Constanța",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0pLdlNQSHJOX2FBNW1vd3laSlVkVzhPY0pWZmRDUFNwUGxibGIwcnA0c1pBVDk0WGxyUHlTQU1lTEtXQm04T3dreE9seFluQzIwYkJDamRxRDFHdEpQSndFNmdEMkRnWlNVeHc3Y21CX0RKRUFsZ1ZfcWJzU2RQUXROc1c0b21idlZaUGZNZll0Q1VFeDc5R2FGbV9xMFNRNnV0dUdiWnVYbUJvWUg5cQ?oc=5",
-    "source": "Informat.ro",
-    "date": "2026-11-17T08:00:00+00:00",
-    "summary": "Autorité navale roumaine : le navire Mariam M, frappé par un drone dans les eaux territoriales de l’Ukraine, s’est échoué dans la zone de Vadu, dans le département de Constanța Informat.ro",
     "image": null
    },
    {
@@ -647,14 +639,6 @@
     "image": null
    },
    {
-    "title": "Voici les images 3D les plus détaillées jamais réalisées de l'épave du cuirassé USS Monitor coulé en 1862",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdnd3bWZCV1JyY2VvcHNtOU1EdVVWcVExeHdSNTA2WUowc2dsdHplQmx6VnlwbGpocG82dWl3R1hBdDd2b0ZLX3pzUVdYRXNjUzQ4TFNLaVhTQlRxRmVoUnRmTEdwek1lNHYyYXNuR3h1QlQ1QTB4NXhrYUQ2bGxRQ0k5T21iOUJWM3M0ODdxUUktNzBKMlkzVnh2YTdtX010STN5OERkTmlVUm5nalEzNUlGYm1lZWxDdEJSbnJqS2RkY3JicnNwNEdpemV4eUo5WjBkMGRQQ1pUTGNieUVmQUE2eUhoa2Fqek5fYWxIV3dIeGRHdGxIU1FB?oc=5",
-    "source": "Science et vie",
-    "date": "2026-03-16T07:00:00+00:00",
-    "summary": "Voici les images 3D les plus détaillées jamais réalisées de l'épave du cuirassé USS Monitor coulé en 1862 Science et vie",
-    "image": null
-   },
-   {
     "title": "Tempêtes en Angleterre : un navire marchand de 1631 ressurgit sur une plage du Dorset",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaDhKaXpLaGJubmhwUTh0VDJXUDI1VjNJMl9NRUQwZzY2dXFtb0xFcGJkVXFqbVpaS1I3cjUwTU55THpzeFhqLVZScVpNd1BwTU1aVmpvd3NWb1JKcHZGeTR1NmdIUXhvblZqRTdKRHVXNEpMRmZxb05JOWd6ZjJFX1dvU0Z4NkthUkc2UVM5amp5Y0RTdGNtSDRsWlFOYnVXM21wcEI1V0NXTERtNjZ5a0JFVFVYMXhzT3JUU0ZPNkdvTXFfem5WaTJ4TXNGaWhpdjBLekxHc3NpMVYydnc?oc=5",
     "source": "Science et vie",
@@ -679,11 +663,27 @@
     "image": null
    },
    {
-    "title": "Le navire, sa construction et ses usages au Moyen Âge dans la France du Ponant, VIe-XVIe siècles - Université de Bretagne Occidentale (UBO, Brest)",
+    "title": "Le navire, sa construction et ses usages au Moyen Âge dans la France du Ponant, VIe-XVIe siècles",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZEpDcGo1S05XZVJBZml0d2MyaHgwc2ttcTdrWGtTYzRvb0k0Q2lJa3NSZ09UMk1MS2UtRU1WTlplVG5aYUtHdnlZWjBjTll4eWxGd3ItbThub2pLZ1YzbWdLZWxJQ3MyMVZNZEVQWHFMejJPM25UOWJ5bjZNWWNDd1lEUWxhZHVpRDFpUTJOX0lRa3ZFV0Rodng5b2tab3hyRkNhckhyQjVDdmFxbVFhaDNqMTNYZkphbjJ2M1lrbmV4Ujc5QXVuanRR?oc=5",
-    "source": "Google News",
+    "source": "UBO | Université de Bretagne Occidentale",
     "date": "2026-01-21T23:16:07+00:00",
-    "summary": "Le navire, sa construction et ses usages au Moyen Âge dans la France du Ponant, VIe-XVIe siècles Université de Bretagne Occidentale (UBO, Brest)",
+    "summary": "Le navire, sa construction et ses usages au Moyen Âge dans la France du Ponant, VIe-XVIe siècles UBO | Université de Bretagne Occidentale",
+    "image": null
+   },
+   {
+    "title": "Dans l’Øresund, la plus grande cogue médiévale jamais découverte en Europe",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2F1dkwyQ3Q5WWpVUDV5ZWpoNHRKRXZRajQ2S1N5eUJXQjJiNXlaaUZteGJENXVwUlpuRmRRak5qLW8wc19QaDRfSXRvZ3JmanluakJGdE9XRndZMU5ZSjFfZTA3RGhkazJGdXJ4eUZiQ3JxQk4zTmdSQUs0b0h3dXB6M2FGeUhmeDJNREw1cHVkWVNtWWNlUXUwSUFrWkFIWUt0Q1pQZnplNkZVVXNyQjJEUXR4RGs2X2VZYQ?oc=5",
+    "source": "Mer et Marine",
+    "date": "2026-01-07T08:00:00+00:00",
+    "summary": "Dans l’Øresund, la plus grande cogue médiévale jamais découverte en Europe Mer et Marine",
+    "image": null
+   },
+   {
+    "title": "L’épave de Hôi An livre ses premiers secrets",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFFaLTVsX1paY3hSMVRhaUc5WDA5SlBULVdyTFNVTU1MZzBaNmJZRnI3Qm1BQ2RMMXMzZTFUWlRUdEpmR2xOZmhZcXo4YWJtRjZOdEdyODFfellsaDJRNGpSUm54TEFqQUM4OTBBeFJxSFFqZERoVHhBTkR0MFphSlFEMW0?oc=5",
+    "source": "lecourrier.vn",
+    "date": "2025-11-22T08:00:00+00:00",
+    "summary": "L’épave de Hôi An livre ses premiers secrets lecourrier.vn",
     "image": null
    }
   ],
@@ -694,14 +694,6 @@
     "source": "La 7",
     "date": "2026-12-10T13:09:11+00:00",
     "summary": "Llega una embarcación con alrededor de 40 personas a Cala Dorada La 7",
-    "image": null
-   },
-   {
-    "title": "Evacúan de urgencia a un pasajero de un buque frente a Tenerife",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQXk1dFB1amhzanl5OVVUSllpRGUzc09hOUFjQnVqVVVLQV9LNTV3cFNGS0xHUG11ZjZ5bERxdFI3bk1zRkZaTll5NFFvWVpnOGJxMTloU0lQYlNVZFVaTlhYOGZsZWlpQnZkZVhLS0FkY3A2WjY4WDg0d0J4OE9pUUI2alFnOVXSAYwBQVVfeXFMT2NXVzlDYXFkOEl5YnJoVGxpRXNwSU93bEY3YjR2YlVNY1pjSnppekg2NGxoWVptTWRRUjAtd29aZnR3NHlkSDhtS21sX18wZnpkRVI3VXo2Nkx5REVqX0NTeXNTV0lIczRBRUtKVE1Ca2dDSW9NZ3pRVldTY2F4TFYyX2JLSXR3VWpOTC0?oc=5",
-    "source": "Diario de Avisos",
-    "date": "2026-12-08T21:25:47+00:00",
-    "summary": "Evacúan de urgencia a un pasajero de un buque frente a Tenerife Diario de Avisos",
     "image": null
    },
    {
@@ -723,9 +715,9 @@
    {
     "title": "Salvamento Marítimo evacua en helicóptero a un pasajero enfermo de un buque situado a 95 millas de Tenerife",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3VsMGVjNHpVbzV3WjB5WE1GYU9oTVdoR3hfV2xrSU5XRDMxWTJyRDd5aERhNG9GbDBSa2h1UU9weTA2X29qb295SDVGWDdMd01Edkxnc2MzcHlRbjVKeUhtQmZha1lqaXhpbDNBYVZfMEFld2I1bUg1NGpWV3NFYjNlWGhVQWItU1JFb1lIdl9CaXZjZ3I3dUVxVnotTlFqWW1BMWZn0gGrAUFVX3lxTE9FakE0eTRwMEI0elhtOFVvUUtLYk9KNTNWamhZcWVwNWxUTFZ1emdQSmxkS1BBdVFmVjJadjZ5R1RYLXFrcTlNN25uZ3pLUUo4WnZjQlBjTzhNTWdhcERacVVjRVR3LTVnQjk2NzJIUk1Db0w4ZGMzdWlrOVVYaXo1TXE2UkVCaWY3ZGltVl9TSlRzQTNRallrMG5PXzY2eUtsWnpTeDgwTWw3WQ?oc=5",
-    "source": "El Día",
+    "source": "Eldía",
     "date": "2026-12-08T12:16:10+00:00",
-    "summary": "Salvamento Marítimo evacua en helicóptero a un pasajero enfermo de un buque situado a 95 millas de Tenerife El Día",
+    "summary": "Salvamento Marítimo evacua en helicóptero a un pasajero enfermo de un buque situado a 95 millas de Tenerife Eldía",
     "image": null
    },
    {
@@ -783,9 +775,33 @@
     "date": "2026-12-05T19:01:02+00:00",
     "summary": "Canarias registra la llegada de 523 migrantes en nueve embarcaciones y busca a siete desaparecidos Cadena SER",
     "image": null
+   },
+   {
+    "title": "Un nuevo cayuco eleva a 422 los migrantes llegados a Canarias en ocho embarcaciones",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmlYUEtrVC1mbWEyaVMzQTcyTGlZdHhtM0VYY0RxRVo0NjVCdlh6XzBtSmZIeVJvWER6ZE14aVZxdWJGTUo0NlREenlKZXZGeGJTUDRwbWRpdmxMUTdVOVB2SEJJdWlqemJRVWxiRW5iQ3B2RGtISHM4SU5paHpNQzBuUG9lZHdWdGV3MWozekNPXzdSZ2lzQWQ4cTdOMHhw0gGmAUFVX3lxTE5HQjdfMUw0aC00dThOY3R2aFRaY1c0Vm84YjBieHJBSmQ5LTNleEFkajExWXlvMUtKb042dVI4YmRkZTFKTk1DNDllNFV2UkJrZlM3WVFwdGROck1sR0c1TjFNV0FhWG0tN2VPWWd5WXlfT0IzcHFkQUVMajFvbDJLZ2dKSXh4RjN4dDhfSk51WUJqNjZLRTFXVlRCdEZxZmpUSFZyQXc?oc=5",
+    "source": "Diario de Sevilla",
+    "date": "2026-12-05T15:41:25+00:00",
+    "summary": "Un nuevo cayuco eleva a 422 los migrantes llegados a Canarias en ocho embarcaciones Diario de Sevilla",
+    "image": null
    }
   ],
   "ar": [
+   {
+    "title": "تم إنقاذ سفينة شحن طولها 150 متراً بعد أن ظلت عالقة لمدة شهر، وحالتها تظهر علامات واعدة.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjZOejdSX3pFbWJwQkdMS1ZjQ3hqUmlLZkFTZi1JTkhsamp6OWQ0QjFqYmtGcV8xZWFjSk5PaTZJZ0ZjTTF5WG9TX2dPZ1MteXRzZUp0emI4eUNFdHVKMWE0X3lLMk9pUzRmS2tBQ2Y0M1NWaW8zQ2NPZHZKaTBsc2JjMXl0MXFVc2hiSVZRanRLNm9RSWN0Wnh5dlA5SzJLUFREOEc3UXpzYk53?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T07:12:43+00:00",
+    "summary": "تم إنقاذ سفينة شحن طولها 150 متراً بعد أن ظلت عالقة لمدة شهر، وحالتها تظهر علامات واعدة. Vietnam.vn",
+    "image": null
+   },
+   {
+    "title": "نجحت سفينة الشحن VTA NEPTUNE في التعافي من جنوحها.",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNld1MEJJVElpQ0hhQnJJU2RqRllpWmJtSzR6SlRtMW5IeXJ4YmloWnhNdUJ4eXdvcmRYM0tKYUxFRm96UG1pRG94bzdEa1VxRTduOEp0czh6bmZTUWpTSW9TTU5vQ2pQOHQ0?oc=5",
+    "source": "Vietnam.vn",
+    "date": "2026-12-11T04:11:44+00:00",
+    "summary": "نجحت سفينة الشحن VTA NEPTUNE في التعافي من جنوحها. Vietnam.vn",
+    "image": null
+   },
    {
     "title": "أنقذت سفينة تابعة للمنطقة البحرية الأولى قارب صيد واجه صعوبات في المياه قبالة مقاطعة كوانغ تري.",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW53bkVwSkFoSlUweFAwSHU3UlNDSnhZQlZtTk4xVU02LTYxaU50dzNvZ015dU82bkh1NGQzM3d0SWFFVjR6dTdPLUplY0pGQkUxMEJNTUJjZ19wcFd5MlZBTnJ4QVFEVUVnN3gtTEVueGp1Z0JQZS1WTGNlVHQyN1VFOEJaSWExZDJUMjdsZFJvWnJlT1RCOE9WZkE4VElNd2I1SkFR?oc=5",
@@ -800,6 +816,14 @@
     "source": "شبكة تواصل الإخبارية",
     "date": "2026-12-08T13:18:17+00:00",
     "summary": "إنقاذ 15 بحاراً من طاقم سفينة شحن جنحت قرب سواحل إسطنبول بسبب العاصفة شبكة تواصل الإخبارية",
+    "image": null
+   },
+   {
+    "title": "إنقاذ 15 بحاراً بينهم 10 مصريين بعد جنوح سفينة شحن قبالة إسطنبول » وكالة الانباء العراقية (واع) | اخبار العراق",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RWjRTeF9SU2FrOExHcVpCOFBXNFY3RXVTNjNTai12VXREWFhiQk1yVG5ldENod0xZajMyRHZhcFVWdFliclp6Y1RqdTNMOFRFMjJ1LUVnd0VKd0Jnb2c?oc=5",
+    "source": "وكالة الانباء العراقية (واع)",
+    "date": "2026-12-08T10:05:25+00:00",
+    "summary": "إنقاذ 15 بحاراً بينهم 10 مصريين بعد جنوح سفينة شحن قبالة إسطنبول » وكالة الانباء العراقية (واع) | اخبار العراق وكالة الانباء العراقية (واع)",
     "image": null
    },
    {
@@ -857,33 +881,17 @@
     "date": "2026-12-07T15:09:00+00:00",
     "summary": "إنقاذ 15 بحاراً بينهم 10 مصريين بعد جنوح سفينة الشحن \"أومايا\" قبالة إسطنبول العربية",
     "image": null
-   },
-   {
-    "title": "ترفع علم جزر القمر.. إنقاذ 10 بحارة مصريين بعد جنوح سفينة شحن في تركيا",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16bE5yUzE3dlJmTjhMY2RjR25IWVdyZU1kdjN6YXZRM2VqNmlOc3poZ19MeGh2a0Fyb2Y3NnZpNERtd0NwWFE2NG5RakNMd1l6X1hB?oc=5",
-    "source": "شبكة تواصل الإخبارية",
-    "date": "2026-12-07T15:00:08+00:00",
-    "summary": "ترفع علم جزر القمر.. إنقاذ 10 بحارة مصريين بعد جنوح سفينة شحن في تركيا شبكة تواصل الإخبارية",
-    "image": null
-   },
-   {
-    "title": "بينهم 10 مصريين.. إنقاذ 15 بحارًا بعد جنوح سفينة الشحن «أومايا» قبالة إسطنبول",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MWEUyd0xsaEg0cThQZjhiY2V1OEVoZEtSaks2ZWhIMkJ4QVA4dWZodDhXWlV1cnJtelBpQjBqdU11R0RaWldJN3htMkc3bWFWd0hF?oc=5",
-    "source": "شبكة تواصل الإخبارية",
-    "date": "2026-12-07T14:16:28+00:00",
-    "summary": "بينهم 10 مصريين.. إنقاذ 15 بحارًا بعد جنوح سفينة الشحن «أومايا» قبالة إسطنبول شبكة تواصل الإخبارية",
-    "image": null
-   },
-   {
-    "title": "تركيا.. إنقاذ سفينة على متنها 10 مصريين في ظروف جوية صعبة",
-    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNajJCV0J4R1dSdmpwYnNXV0hZNE9HRjIybVZLM1lyZTF5d3ZJUEloeU5sV2JycEFiZUg0MURxeUJjci15Vl9sSXVDYXR4akFaZDY5SGduZTdPa2txZjk5QlBJVlJvWS1KRU9FNGI2elg0VHZfbmpaUUVxbDVpeXNQMnZLX0ZmU0trRzMwTGp1Z21RcUlpbGdWR0Zud3lLUTlnbVNHbDcyakM3UkZoajdlR0Z0UTdYdGdGc2RHZFFrSXBzQjJjZkJUUk04STh0OWVGa2N4c01XcFhMQU0zU0VHOEJqZ1BrNHBkQVU3QlYzNTZIcXRNOXlCNUFwN21wVmtCaDNfYkx3akFzdFRFbjl5aFNiZnl1WW1kYTQ2cGNXeEJTOHlYSUl2dUNWR19adkRFUGpWeGpxVF9GN1R1UlkwSVlyNUFDMkx6Qk9NejAwdWltNV9Wd3c?oc=5",
-    "source": "جريدة زمان التركية",
-    "date": "2026-12-07T12:31:09+00:00",
-    "summary": "تركيا.. إنقاذ سفينة على متنها 10 مصريين في ظروف جوية صعبة جريدة زمان التركية",
-    "image": null
    }
   ],
   "pt": [
+   {
+    "title": "Salvamento Marítimo resgata 523 migrantes nas Canárias e procura sete homens que se lançaram ao mar",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTVwUHpMQ0lMSkN5WnBsbXh3RzZHdjMtLVM4TXdiXzdwX29Eak1kWlFHc2xLdkl2ZWR6dXhCOF9majFSUTVVd2Z0UmRxTUdJQ2twc1ZyNFRTak9zSExZRTZjUW5nWFdJWERtVUhFdTQyaG1oRjBoWWFhVl9OLVV1eklEbzlRaGJ5VXlkbkRuMTk0ME1rM2c4WndJWV9QcGRkN1BKN2YtXzF1ejZxbzZDU3BYaHdxaUllaVg0SUdwSG9waHp2NzdoU3NlZw?oc=5",
+    "source": "pressnet.pt",
+    "date": "2026-12-05T21:26:22+00:00",
+    "summary": "Salvamento Marítimo resgata 523 migrantes nas Canárias e procura sete homens que se lançaram ao mar pressnet.pt",
+    "image": null
+   },
    {
     "title": "Resgatados 523 migrantes em embarcações hoje ao largo das Canárias",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON1JBc1UtTlhKLXl2NnNmOTh5aURPYVVKY3RKVjJycXZNZE9kLVVHNjNxa05idHFGSUxtb0oxVnRXQnNUZ1lMTFZJVUNJSzNqbE4ydWwzU3NGSFdidVNPd1FpQ3p5S1V2WnJZbUhLT3RRX2swRzNkUG5DV1RBc2dGbTJsWS1sV0l5OWtHaVBOak94ZXFWR2J2S2ZBTlNmd2o3SzJFSExYN19TMnlZd1E?oc=5",
@@ -933,27 +941,11 @@
     "image": null
    },
    {
-    "title": "Espanha avalia risco ambiental após navio-tanque com 7 mil toneladas de diesel virar perto de Ibiza",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WVlhSMktYdWxQeFRXVi1vc2w3VnFjbjN6WXBZTUR3YUZmYTVfRG9ZOGtSbF9DTGRqWlI5MU9Jd0dFYmlSakZXYlEyZFprdmhmMjRCRW5McTZEREQySzN6WmNvUdIBaEFVX3lxTE1oZ1M4a1BwbXdoWG9MSV9RVjhxT21nWXFsa2NzZ1VBTTB1RTlYdWpfVHRfd0QzNGhNd1p4NmRfZHZwWnRvMWMwMkNFeWhnUmVheXZzUjZYZ2h3UnFGSVZSaEZDMHVGMWVW?oc=5",
-    "source": "BBC",
-    "date": "2026-11-26T08:00:00+00:00",
-    "summary": "Espanha avalia risco ambiental após navio-tanque com 7 mil toneladas de diesel virar perto de Ibiza BBC",
-    "image": null
-   },
-   {
     "title": "Espanha: emergência é ativada após naufrágio de petroleiro em que morreu um tripulante",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWE9acF9jdVhmbzdoX3lacjVaajNOdW1OT1VSbkZya3h6Z0FhdHJhMHdZVUlfOGJsdElqcF9yTmVuSUpWVTJjd1hZdTNGSVhPQ1AzWFJGcFV0M25XTW9ZejI5UWs1S3FTc0h3cWRPRkRTRXgzMDgwZjlQc0tDSXZMb2FsZld1X09Ja0N0QVRZQk5PdDdETi0yYTlrQ3E5cjI1TkdqQ1dubFdncDJSdzk1U0h3NU5DMllmVnJIQk9YZEFGMTg0THJEbWxHQ0h3ZHpzcHRKekdkSmlPNlQ2VnQ0?oc=5",
     "source": "Montevideo Portal",
     "date": "2026-11-26T08:00:00+00:00",
     "summary": "Espanha: emergência é ativada após naufrágio de petroleiro em que morreu um tripulante Montevideo Portal",
-    "image": null
-   },
-   {
-    "title": "Navio com 7 mil toneladas de diesel afunda perto de Ibiza e deixa um morto",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU1hSTBjczZuNVVFV2FzMkdNQWVwaVBYZ252TnNiZlVvNkV2N3hJM0JoZnJrY1Vod3hXdjNLeHMwZG9sWnMtaDZfNTg5ZS1QT3BxWHQ4blE0VHFHOWZVNkh1UTdzSkN1d1Y0aVRTbXFJQ3FBUjRJZzJmZXl4YnJKMFFwY2xYYks3SG9lRnhBWk0wZGZZT0J6SWhVYmM3YTgxYm1UYUplS1BsMFE?oc=5",
-    "source": "Metrópoles",
-    "date": "2026-11-26T08:00:00+00:00",
-    "summary": "Navio com 7 mil toneladas de diesel afunda perto de Ibiza e deixa um morto Metrópoles",
     "image": null
    },
    {
@@ -978,6 +970,14 @@
     "source": "Demócrata",
     "date": "2026-11-26T08:00:00+00:00",
     "summary": "O que acontece quando um barco afunda com milhares de toneladas de combustível Demócrata",
+    "image": null
+   },
+   {
+    "title": "Um marinheiro morto e seis feridos após o naufrágio de um navio carregado de combustível perto de Ibiza",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGhFN290dHNUOTRNZVBqX2d6emhUYktYalVSRFBSVi11c2RDUkFxbVRqZTN4c1ZlOEo3Y2JXc0cxWjhaWGR3dkc0R09lRmlQSnZxUF9oZlp5LXpaNkRjTUJtY0p1cjR0QjkyeDI0TWZFZUZIS25Rbncxb3JJNHN1RXNLdDFpZnpvZEFid19ObXdNVEpjZnVmdG9qeWFQN1hINHpDeU51T2JkYjVlRmdKeFQxOFlCejA1NVZGY3d30gHDAUFVX3lxTFBtTzg0bUJxR1lsWkExUl9HT3Q0TGZQalJnV3RuQWpFR2sxTDQ4R1pCanlLd3FOY2R5Mk1CQVNUckREbENTUnFySzA0cXFlWFhnYmNIYkdNczdEYW02ZUx2VDlKRW9qTUZzNkNYaDdiUG5zbmZDZ3FEdWZWS09aaTZPNTY4aXFlZlFtVmlmckhHd3dxZUtpTHVHSjZjbU93TG5zZVl2bElXMDltZGpfcHR5V3RpdklYeDhhMnUwT1VmQkpSQQ?oc=5",
+    "source": "Demócrata",
+    "date": "2026-11-26T08:00:00+00:00",
+    "summary": "Um marinheiro morto e seis feridos após o naufrágio de um navio carregado de combustível perto de Ibiza Demócrata",
     "image": null
    }
   ]
